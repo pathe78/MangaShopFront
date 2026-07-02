@@ -1,0 +1,31 @@
+<div class="hero-scene text-center text-white">
+    <div class="hero-scene-content">
+        <h1>Se connecter</h1>
+    </div>
+</div>
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div id="messageSignin"></div>
+            <form id="signinForm">
+                <div class="mb-3">
+                    <label for="signinEmail" class="form-label">Adresse e-mail</label>
+                    <input type="email" class="form-control" id="signinEmail" name="email" placeholder="Entrez votre adresse e-mail" required>
+                    <div class="invalid-feedback">
+                        Email ou mot de passe incorrect
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="signinPassword" class="form-label">Mot de passe</label>
+                    <input type="password" class="form-control" id="signinPassword" name="password" placeholder="Entrez votre mot de passe" required>
+                    <div class="invalid-feedback">
+                        Email ou mot de passe incorrect
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Se connecter</button>
+            </form>
+            <p class="text-center mt-3">Vous n'avez pas de compte ? <a href="/signup">Inscrivez-vous ici</a></p>
+        </div>
+    </div>
+</div>

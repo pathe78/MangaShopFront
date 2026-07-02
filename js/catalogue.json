@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "serie": "One Piece",
+        "volume": 1,
+        "title": "One Piece - tome 1",
+        "auteur": "Eiichiro Oda",
+        "description": "Adventure, Fantasy",
+        "stock": 10,
+        "prix": "9.99",
+        "image": "onepiece.png"
+    },
+    {
+        "id": 2,
+        "serie": "Naruto",
+        "volume": 1,
+        "title": "Naruto - tome 1",
+        "auteur": "Masashi Kishimoto",
+        "description": "Action, Adventure",
+        "stock": 15,
+        "prix": "8.99",
+        "image": "naruto.png"
+    },
+    {
+        "id": 3,
+        "serie": "Naruto",
+        "volume": 2,
+        "title": "Naruto - tome 2",
+        "auteur": "Masashi Kishimoto",
+        "description": "Action, Adventure",
+        "stock": 12,
+        "prix": "9.50",
+        "image": "naruto.png"
+    },
+    {
+        "id": 4,
+        "serie": "Naruto",
+        "volume": 3,
+        "title": "Naruto - tome 3",
+        "auteur": "Masashi Kishimoto",
+        "description": "Action, Adventure",
+        "stock": 8,
+        "prix": "9.50",
+        "image": "naruto.png"
+    },
+    {
+        "id": 5,
+        "serie": "One Piece",
+        "volume": 2,
+        "title": "One Piece - tome 2",
+        "auteur": "Eiichiro Oda",
+        "description": "Adventure, Fantasy",
+        "stock": 10,
+        "prix": "10.00",
+        "image": "onepiece.png"
+    }
+]

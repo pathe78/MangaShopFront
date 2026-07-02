@@ -33,6 +33,7 @@ const LoadContentPage = async () => {
 
   // Ajout du contenu JavaScript
   if (actualRoute.pathJS != "") {
+    console.log('Loading script:', actualRoute.pathJS);
     // Création d'une balise script
     var scriptTag = document.createElement("script");
     scriptTag.setAttribute("type", "text/javascript");
@@ -40,6 +41,7 @@ const LoadContentPage = async () => {
 
     // Ajout de la balise script au corps du document
     document.querySelector("body").appendChild(scriptTag);
+    console.log('Script tag added to body');
   }
 
   // Changement du titre de la page

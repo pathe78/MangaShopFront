@@ -1,0 +1,165 @@
+<div class="hero-scene text-center text-white">
+    <div class="hero-scene-content">
+        <h1>Catalogue</h1>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="text-center my-4">
+        <button type="button" data-bs-toggle="modal" data-bs-target="#AjouterCatalogueModal" class="btn btn-primary">
+            Ajouter un manga
+        </button>
+    </div>
+
+    <!-- Contenu généré dynamiquement -->
+    <div id="catalogueContainer" class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3"></div>
+
+    <!-- TEMPLATE A CLONER -->
+    <div id="mangaTemplate" class="col p-3" style="display:none;">
+        <div class="image-card">
+            <img class="imgManga rounded w-100" src="">
+            <p class="titre-image">
+                <a href="#" class="linkManga" data-bs-toggle="modal" data-bs-target="#mangaDetailModal"></a>
+            </p>
+            <div class="action-image-buttons">
+                <button class="btn btn-outline-light delete-btn"><i class="bi bi-trash"></i></button>
+                <button class="btn btn-outline-light edit-btn"><i class="bi bi-pencil-square"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Détail -->
+    <div class="modal fade" id="mangaDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 id="mangaDetailLabel" class="modal-title"></h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body row">
+                    <div class="col-md-4">
+                        <img id="detailImage" alt="image" src="" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-8">
+                        <p><strong>Auteur :</strong> <span id="detailAuteur"></span></p>
+                        <p><strong>Description :</strong></p>
+                        <p id="detailDescription"></p>
+                        <p><strong>Série :</strong> <span id="detailSerie"></span></p>
+                        <p><strong>Volume :</strong> <span id="detailVolume"></span></p>
+                        <p><strong>Prix :</strong> <span id="detailPrix"></span> €</p>
+                        <button class="btn btn-primary" id="openSerieBtn">Voir tous les tomes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Ajouter -->
+    <div class="modal fade" id="AjouterCatalogueModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Ajouter un manga</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="addMangaForm">
+                        <div class="mb-3">
+                            <label class="form-label">Titre</label>
+                            <input id="addTitre" type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Image (URL)</label>
+                            <input id="addImage" type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Description</label>
+                            <textarea id="addDescription" class="form-control"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Prix</label>
+                            <input id="addPrix" type="number" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Stock</label>
+                            <input id="addStock" type="number" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">ID Auteur</label>
+                            <input id="addAuteur" type="number" class="form-control">
+                        </div>
+
+                        <div class="text-center">
+                            <button type="button" class="btn btn-primary" id="addMangaBtn">Enregistrer</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Éditer -->
+    <div class="modal fade" id="EditerCatalogueModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Modifier le manga</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editMangaForm">
+                        <input type="hidden" id="editId">
+
+                        <div class="mb-3">
+                            <label class="form-label">Titre</label>
+                            <input id="editTitre" type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Image (URL)</label>
+                            <input id="editImage" type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Description</label>
+                            <textarea id="editDescription" class="form-control"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Prix</label>
+                            <input id="editPrix" type="number" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Stock</label>
+                            <input id="editStock" type="number" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">ID Auteur</label>
+                            <input id="editAuteur" type="number" class="form-control">
+                        </div>
+
+                        <div class="text-center">
+                            <button type="button" id="editMangaBtn" class="btn btn-primary">Sauvegarder</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Supprimer -->
+    <div class="modal fade" id="SuppressionCatalogueModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Supprimer le manga ?</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p id="deleteTitre"></p>
+                    <button class="btn btn-danger" id="confirmDeleteBtn">Supprimer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+

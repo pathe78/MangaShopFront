@@ -1,0 +1,28 @@
+<div class="hero-scene text-center text-white">
+    <div class="hero-scene-content">
+        <h1><span id="heroSerieTitle">Titre de la série</span></h1>
+    </div>
+</div>
+
+<div class="container mt-4">
+    <div id="produitContainer" class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3"></div>
+</div>
+
+
+<template id="produitTemplate">
+    <div class="col p-3">
+        <div class="card image-card h-100">
+            <img src="" alt="Image du produit" class="card-img-top produit-image">
+
+            <div class="card-body">
+                <h2 class="titre-image text-white produit-title"></h2>
+                <p><strong>Auteur :</strong> <span class="produit-auteur"></span></p>
+                <p><strong>Série :</strong> <span class="produit-serie"></span></p>
+                <p><strong>Volume :</strong> <span class="produit-volume"></span></p>
+                <p><strong>Prix :</strong> <span class="produit-prix"></span> €</p>
+                <p><strong>Stock :</strong> <span class="produit-stock"></span></p>
+                <button class="btn btn-primary produit-add-btn">Ajouter au panier</button>
+            </div>
+        </div>
+    </div>
+</template>

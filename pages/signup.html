@@ -1,0 +1,31 @@
+<div class="hero-scene text-center text-white">
+    <div class="hero-scene-content">
+        <h1>S'inscrire</h1>
+    </div>
+</div>
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <h2 class="text-center mb-4">Créez votre compte</h2>
+            <div id="messageSignup"></div>
+            <form id="signupForm">
+                <div class="mb-3">
+                    <label for="signupNom" class="form-label">Nom complet</label>
+                    <input type="text" class="form-control" id="signupNom" name="nom" placeholder="Entrez votre nom complet" required>
+                </div>
+                <div class="mb-3">
+                    <label for="signupEmail" class="form-label">Adresse e-mail</label>
+                    <input type="email" class="form-control" id="signupEmail" name="email" placeholder="Entrez votre adresse e-mail" required>
+                </div>
+                <div class="mb-3">
+                    <label for="signupPassword" class="form-label">Mot de passe</label>
+                    <input type="password" class="form-control" id="signupPassword" name="password" placeholder="Entrez votre mot de passe (min. 8 caractères)" required minlength="8">
+                    <small class="form-text text-muted">Le mot de passe doit contenir au moins 8 caractères</small>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">S'inscrire</button>
+            </form>
+            <p class="text-center mt-3">Vous avez déjà un compte ? <a href="/signin">Connectez-vous ici</a></p>
+        </div>
+    </div>
+</div>

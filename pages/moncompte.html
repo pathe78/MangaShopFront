@@ -1,0 +1,70 @@
+<div id="authCheck">
+    <div class="hero-scene text-center text-white">
+        <div class="hero-scene-content">
+            <h1>Mon compte</h1>
+        </div>
+    </div>
+
+    <div class="container text-center mt-5">
+        <div id="notConnected" style="display: none;">
+            <h2>Vous n'êtes pas connecté</h2>
+            <p>Veuillez vous connecter pour accéder à votre compte.</p>
+            <a href="/signin" class="btn btn-primary">Se connecter</a>
+            <a href="/signup" class="btn btn-secondary">S'inscrire</a>
+        </div>
+
+        <div id="connectedContent" style="display: none;">
+            <h2>Bienvenue <span id="userName"></span>!</h2>
+            <p>Email: <span id="userEmail"></span></p>
+            <button class="btn btn-danger mt-3" id="deconnexionBtn">Déconnexion</button>
+        </div>
+    </div>
+
+    <div id="userPanelContent" style="display: none;" class="container mt-4">
+        <h2 class="text-center">Mes activités</h2>
+
+        <div class="container mt-4">
+            <ul class="nav nav-tabs" id="accountTabs" role="tablist">
+                <li class="nav-items" role="presentation">
+                    <button class="nav-link active" id="panier-tab" data-bs-toggle="tab" data-bs-target="#panier" type="button"
+                        role="tab" aria-controls="panier" aria-selected="true">
+                        Mon panier
+                    </button>
+                </li>
+                <li class="nav-items" role="presentation">
+                    <button class="nav-link" id="achats-tab" data-bs-toggle="tab" data-bs-target="#achats" type="button"
+                        role="tab" aria-controls="achats" aria-selected="true">
+                        Mes historiques d'achats
+                    </button>
+                </li>
+                <li class="nav-items" role="presentation">
+                    <button class="nav-link" id="avis-tab" data-bs-toggle="tab" data-bs-target="#avis" type="button" role="tab"
+                        aria-controls="avis" aria-selected="true">
+                        Mes avis
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content mt-3" id="accountTabsContent">
+                <!-- Onglet Mon Panier -->
+                <div class="tab-pane fade show active" id="panier" role="tabpanel" aria-labelledby="panier-tab">
+                    <h3>Mon panier</h3>
+                    <p>Voici les mangas que vous avez ajoutés à votre panier.</p>
+                    <div id="panierContent"></div>
+                </div>
+
+                <!-- Onglet Mes historiques d'achats -->
+                <div class="tab-pane fade" id="achats" role="tabpanel" aria-labelledby="achats-tab">
+                    <h3>Mes historiques d'achats</h3>
+                    <p>Vous n'avez pas encore effectué d'achats.</p>
+                </div>
+
+                <!-- Onglet Mes avis -->
+                <div class="tab-pane fade" id="avis" role="tabpanel" aria-labelledby="avis-tab">
+                    <h3>Mes avis</h3>
+                    <p>Vous n'avez pas encore écrit d'avis.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
